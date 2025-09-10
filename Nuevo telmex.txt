@@ -1,0 +1,15 @@
+pip install -U openai-whisper   
+choco install ffmpeg  
+pip install setuptools-rust                                                                             
+pip install whisperx  
+pip install git+https://github.com/m-bain/whisperx.git
+pip install pyannote.audio               
+pip install -qq pyannote.audio  
+pip install python-dotenv   
+pip install pyinstaller
+                 
+                                                                                                               
+                                                                                                        
+                                                                                                        
+
+                   
